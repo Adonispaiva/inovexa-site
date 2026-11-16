@@ -20,7 +20,7 @@
             window.location.replace('https://www.inovexa.software' + window.location.pathname + window.location.search + window.location.hash);
         }
     </script>
-    <link rel="preload" as="image" href="./logo_inovexa_3d_brilhante_transparent_cropped.png" fetchpriority="high">
+    <link rel="preload" as="image" href="./logo-inovexa-platina.png" fetchpriority="high">
     <link rel="stylesheet" href="./assets/css/site.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,9 +30,8 @@
         * { box-sizing: border-box; }
         body { background: #060B18; color: #F8FAFC; }
         .site-bg { background: radial-gradient(circle at 78% 8%, rgba(59,130,246,.15), transparent 28rem), radial-gradient(circle at 10% 38%, rgba(34,211,238,.07), transparent 24rem), #060B18; }
-        .header-surface { background: linear-gradient(180deg, #48617F 0%, #3E5876 100%); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); box-shadow: 0 8px 22px rgba(6,11,24,.22); }
+        .header-surface { background: radial-gradient(ellipse at 76% 100%, #060D1B, transparent 48%), #050B17; backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); box-shadow: 0 8px 22px rgba(6,11,24,.22); }
         .header-surface > div:first-child > a:first-child { position: relative; isolation: isolate; overflow: visible; background: transparent; }
-        .header-surface > div:first-child > a:first-child::before { content: ''; position: absolute; z-index: 0; pointer-events: none; width: 190%; height: 220%; left: 50%; top: 50%; transform: translate(-50%, -50%); background: radial-gradient(ellipse at center, rgba(220,236,250,.52) 0%, rgba(190,220,243,.32) 28%, rgba(150,194,226,.16) 48%, rgba(115,157,194,.07) 64%, rgba(72,97,127,.02) 76%, rgba(72,97,127,0) 86%); }
         .hero-indicator-support { color: inherit; font-family: inherit; font-size: inherit; font-weight: 400; line-height: inherit; letter-spacing: inherit; opacity: inherit; }
         .header-surface > div:first-child > a:first-child img { position: relative; z-index: 1; }
         .panel { background: rgba(16,26,49,.78); border: 1px solid rgba(148,163,184,.14); }
@@ -83,7 +82,6 @@
         .status { display: inline-flex; width: fit-content; border-radius: 9999px; border: 1px solid rgba(148,163,184,.2); padding: .45rem .75rem; font-size: .67rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
         @media (max-width: 1023px) { .constellation { min-height: 36rem; } }
         @media (max-width: 639px) {
-            .header-surface > div:first-child > a:first-child::before { width: 160%; height: 190%; }
             .product-card { min-width: 0; }
             .constellation { min-height: auto; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .75rem; padding-top: 0; }
             .constellation::before, .orbit-line, .core { display: none; }
@@ -109,7 +107,7 @@
     <header class="header-surface sticky top-0 z-50 border-b border-white/10">
         <div class="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-4 sm:px-8 lg:px-10">
             <a href="#top" class="focus-ring shrink-0" aria-label="Inovexa Software, início">
-                <img src="./logo_inovexa_3d_brilhante_transparent_cropped.png" alt="Inovexa Software" class="h-auto w-[11rem] object-contain sm:w-[13rem] lg:w-[17.5rem]">
+                <img src="./logo-inovexa-platina.png" width="1407" height="385" alt="Inovexa Software" class="h-auto w-[11rem] object-contain sm:w-[13rem] lg:w-[17.5rem]">
             </a>
             <nav class="hidden items-center gap-7 text-sm text-slate-300 lg:flex" aria-label="Navegação principal">
                 <a class="focus-ring transition-colors hover:text-white" href="#produtos">Produtos</a>
@@ -218,6 +216,7 @@
                     <dl class="info-grid mt-5"><div class="info-item"><dt>Problema</dt><dd>Impulsos e acesso recorrente a apostas.</dd></div><div class="info-item"><dt>Como ajuda</dt><dd>Cria uma pausa antes do acesso e oferece recursos de apoio.</dd></div><div class="info-item"><dt>Objetivo</dt><dd>Apoiar decisões mais conscientes.</dd></div></dl>
                     <div class="summary mt-5 space-y-3 text-sm leading-7 text-slate-300"><p>O AntiBet ajuda você a criar uma pausa de segurança antes de acessar sites, apps ou conteúdos de apostas.</p><p>O AntiBet é uma ferramenta de apoio e prevenção. Não substitui profissionais de saúde.</p></div>
                     <div class="mt-6 rounded-2xl border border-white/10 bg-black/20 p-4 text-sm leading-6 text-slate-300"><strong class="text-white">Como o produto ajuda:</strong> cria uma pausa de segurança antes do acesso a apostas, oferece possibilidade de bloqueios de sites e aplicativos e recursos de apoio para decisões mais conscientes.</div>
+                    <div class="mt-6 flex flex-wrap gap-3"><a href="/antibet/" class="focus-ring inline-flex min-h-11 items-center justify-center rounded-full bg-inovexa-blue px-5 py-2.5 text-sm font-bold text-white hover:bg-blue-500">Conheça o AntiBet</a></div>
                 </article>
 
                 <article id="produto-bitlinker" class="product-card panel rounded-[2rem] p-6 sm:p-8">
